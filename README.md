@@ -45,5 +45,7 @@ Prompt Hub — это веб-приложение для создания, хр�
 - Декораторы: +++Format
 
 Запуск проекта
+
 npm install
+
 npm run dev
